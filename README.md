@@ -1,7 +1,44 @@
-# Customer Churn Prediction and Intelligent Retention Strategy Optimization
+# Customer Churn Prediction and Retention Optimization
 
-## Business objective
-Prioritize retention outreach for a simulated subscription telecommunications business using predicted churn risk and an explicit economic decision rule.
+## Project Overview
+
+Customer churn presents a significant challenge for
+subscription-based businesses, affecting revenue,
+profitability, and long-term customer relationships.
+
+This project demonstrates an end-to-end data science
+approach to predicting customer churn, identifying
+high-risk customer segments, and optimizing retention
+strategies through machine learning, statistical
+analysis, and economic decision modeling.
+
+The analysis uses 6,000 synthetic customer records
+to simulate a telecommunications business environment.
+
+## Technologies and Tools
+
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- SciPy
+- Matplotlib
+- Jupyter Notebook
+- Git and GitHub
+
+## Core Competencies Demonstrated
+
+- Exploratory Data Analysis (EDA)
+- Synthetic Data Generation
+- Statistical Hypothesis Testing
+- Feature Engineering
+- Machine Learning Classification
+- Hyperparameter Optimization
+- Cross-Validation
+- Model Explainability
+- Customer Risk Segmentation
+- Cost-Benefit Analysis
+- Business Decision Optimization
+
 
 ## Results
 - 6,000 independently simulated customers; 17.77% churn prevalence.
@@ -47,5 +84,4 @@ Open `notebooks/Customer_Churn_Analysis.ipynb`. The script regenerates the datas
 ## Limitations and next steps
 Synthetic outcomes reflect assumptions, not actual customer behavior. Random splitting does not validate future time periods. Probability calibration, real-world external validation, intervention experiments and sensitivity analysis are needed before operational use. Do not interpret feature importance or contract associations as causal. Review and understand the code before presenting it.
 
-## Acknowledgments
-Inspired by concepts learned through IBM coursework on Coursera. This separate, AI-assisted portfolio implementation uses independently generated data and is not an official course solution.
+
