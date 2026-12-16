@@ -1,0 +1,2 @@
+model,roc_auc,average_precision,accuracy,recall,precision,threshold,holdout_value,contact_all_value,contact_none_value,contacts
+logistic,0.7630986866827443,0.4607661182583759,0.79,0.5117370892018779,0.42412451361867703,0.28,1821.0,-4815.0,0,257

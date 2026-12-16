@@ -1,0 +1,5 @@
+model,cv_ap,parameters
+logistic,0.43826770166666085,{'logisticregression__C': 1}
+forest,0.4167901556970109,{'max_depth': 4}
+boosting,0.4104711484640095,{'max_leaf_nodes': 7}
+baseline,0.17777777777777778,{}
