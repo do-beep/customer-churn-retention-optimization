@@ -44,7 +44,7 @@ to simulate a telecommunications business environment.
 - 6,000 independently simulated customers; 17.77% churn prevalence.
 - Selected model: logistic; holdout ROC-AUC 0.7631, average precision 0.4608.
 - Accuracy 79.00%, recall 51.17%, precision 42.41% at validation-selected threshold 0.28.
-- Scenario net value on 1,200 holdout customers: $1,821, versus $-4,815 for contacting everyone and $0 for no outreach. These are simulated scenario estimates, not realized savings.
+- Simulated net retention value across 1,200 holdout customers: USD 1,821 for targeted outreach, compared with a loss of USD 4,815 for contacting everyone and USD 0 for no outreach. These are simulated estimates, not realized savings.
 
 ![Model comparison](figures/models.png)
 ![ROC curve](figures/roc_curve.png)
